@@ -1,0 +1,42 @@
+{
+  "name": "agent-replay",
+  "version": "0.1.0",
+  "description": "Turn your Claude Code / coding-agent session logs into a readable timeline in your terminal — every tool call, file edit, and token spent, replayed.",
+  "type": "module",
+  "bin": {
+    "agent-replay": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/cli.tsx --format esm --clean --minify",
+    "dev": "tsx src/cli.tsx",
+    "start": "node dist/cli.js"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agent",
+    "cli",
+    "devtools",
+    "terminal",
+    "jsonl"
+  ],
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ink": "^5.0.1",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "tsup": "^8.2.4",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
